@@ -22,5 +22,5 @@ def solve(grid: list[str], axis_aligned: bool) -> int:
     return square_count
 
 
-print(solve(load_input(), True))
-print(solve(load_input(), False))
+print(f"Count of axis-aligned squares: {solve(load_input(), True)}")
+print(f"Count of all squares: {solve(load_input(), False)}")
